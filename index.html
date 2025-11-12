@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="pt">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Accessible Persona</title>
+  <link href="style.css" rel="stylesheet" type="text/css" />
+</head>
+
+<body>
+    <div id="sr-announcer" aria-live="polite" aria-atomic="true"
+       style="position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden;"></div>
+
+  <a class="skip-link" href="#maincontent">Skip to main content</a>
+
+  <div class="container">
+    <header>
+      <h1 id="page-title">Accessible Persona</h1>
+
+      <div class="toolbar" role="toolbar" aria-label="Accessibility controls">
+        <label for="size-select">Text size</label>
+        <select id="size-select" aria-label="Select text size">
+
+          <option value="medium">Normal</option>
+          <option value="large">Large</option>
+          <option value="xlarge">Super Large</option>
+        </select>
+
+        <label for="lang-select">Language</label>
+        <select id="lang-select" aria-label="Select language">
+           <option value="pt">Português</option>
+          <option value="en">English</option>
+        </select>
+      </div>
+    </header>
+
+    <main id="maincontent" tabindex="-1" role="main" aria-labelledby="page-title">
+
+      <div class="persona-area" role="region" aria-label="Persona card">
+        <aside class="card" aria-labelledby="persona-name" role="complementary">
+          <img src="Luis.PNG"
+            alt="Image of a boy with down syndrome and glasses smiling while using a phone. He is in a supermarket"
+            role="img"
+            aria-label="Image of a boy with down syndrome and glasses smiling while using a phone. He is in a supermarket"
+            aria-describedby="persona-desc" class="avatar" />
+        </aside>
+
+        <section class="card" aria-labelledby="persona-name" aria-describedby="persona-desc">
+          <div id="parts" aria-live="polite">
+          </div>
+        </section>
+      </div>
+      <footer>
+        <div class="card" style="margin-top:10px;">
+          <p id="contact-label">If you struggle with wandering throught the website,please email us at:</p>
+          <p><a id="contact-email" href="mailto:helppersona@gmail.com">helppersona@gmail.com</a></p>
+        </div>
+      </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
